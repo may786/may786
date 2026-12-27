@@ -17,14 +17,14 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 | --- | --- |
 | [Enterprise ERP](https://github.com/may786/enterprise-erp-system) | Inventory control, movement ledger, transactions |
 | [Retail POS](https://github.com/may786/pos-accounting-system) | Register dashboard, atomic checkout and receipt-based returns, net-sales reporting |
-| [Multi-vendor E-commerce](https://github.com/may786/multivendor-ecommerce) | Catalog, vendor filtering, cart and ordering |
+| [Multi-vendor E-commerce](https://github.com/may786/multivendor-ecommerce) | Catalog, vendor filtering, cart, ordering and Stripe test-mode payment integration |
 | [SaaS CRM](https://github.com/may786/saas-crm-platform) | Sales pipeline, tenant-scoped deals, React/TypeScript |
 | [HR & payroll](https://github.com/may786/hr-payroll-management) | Java/Spring Boot, employee directory and simplified payroll |
 | [Job portal](https://github.com/may786/fullstack-job-portal) | Search, applications and employer API |
 | [Appointment booking](https://github.com/may786/appointment-booking-system) | Scheduling, overlap detection, cancellation |
 | [Real-time chat](https://github.com/may786/realtime-chat-application) | Socket.IO, rooms and member presence |
 | [Authentication API](https://github.com/may786/nodejs-authentication-api) | Hashing, expiration, token revocation and rate limiting |
-| [Django commerce suite](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) | Django catalog, session cart, atomic checkout, staff fulfillment, support tickets and read-only inventory reporting |
+| [Django commerce suite](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) | Django catalog, atomic checkout, Stripe sandbox payments, staff fulfillment, support and reporting |
 | [Laravel REST API](https://github.com/may786/laravel-rest-api) | Resource endpoints, pagination and validation |
 | [Market data comparison lab](https://github.com/may786/crypto-arbitrage-scanner) | Synthetic quote comparison and fee-aware calculations |
 | [Spring Boot Microservices](https://github.com/may786/spring-boot-microservices) | Two REST services, downstream HTTP calls and failure handling |
@@ -34,7 +34,7 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 
 ## Python / Django e-commerce projects
 
-[Northline Commerce Django lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) includes four connected demonstrations: storefront and checkout, inventory and fulfillment, customer support, and reporting. It uses real Django models, migrations, forms, authentication, templates, a paginated product JSON API and 20 regression tests. The lab includes six extension exercises and uses synthetic data only.
+[Northline Commerce Django lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) includes four connected demonstrations: storefront and checkout, inventory and fulfillment, customer support, and reporting. It uses real Django models, migrations, forms, authentication, templates, a paginated product JSON API and 28 regression tests. The lab includes six extension exercises and uses synthetic data only.
 
 ## Technical practice
 
@@ -79,6 +79,13 @@ These are original Bagisto-oriented Laravel demonstrations tested on normalized 
 - [RetailDesk returns workflow](https://github.com/may786/pos-accounting-system#receipt-based-returns) — models partial returns, idempotent requests, stock restoration and net-sales reporting in SQLite transactions.
 - [Data structures and algorithms lab](https://github.com/may786/python-coding-challenges/tree/main/algorithms) — graph traversal, shortest paths, sorting, union-find, topological ordering and LRU caching with complexity notes.
 - [Laravel component exercises](https://github.com/may786/php-programming-exercises/tree/main/laravel-lab) — actual Illuminate validation and collection pipelines, checked by Composer and GitHub Actions.
+
+## E-commerce payment integration
+
+- [Marketlane payment implementation](https://github.com/may786/multivendor-ecommerce#stripe-hosted-checkout--optional-sandbox-integration) — Stripe hosted Checkout, server-calculated AED totals, idempotent stock reservations, verified webhook updates and expiry handling.
+- [Northline Django payment implementation](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) — authenticated order payment, Stripe test-mode sessions, webhook verification and fulfillment blocked until confirmation.
+
+Both use test-mode credentials only, synthetic data and mocked provider sessions in automated tests. Neither processes live payments or implements production merchant settlement.
 
 ## Engineering quality
 
