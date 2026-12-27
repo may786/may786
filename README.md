@@ -7,7 +7,7 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 ## Technologies represented
 
 - **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue
-- **Backend:** PHP, Laravel, Node.js, Express, Java, Spring Boot, Python, FastAPI
+- **Backend:** PHP, Laravel, Node.js, Express, Java, Spring Boot, Python, Django, FastAPI
 - **Data:** SQLite, MySQL, MongoDB, H2, SQL, transactional data modelling
 - **Engineering:** Git, validation, API design, automated testing, documentation
 
@@ -24,12 +24,17 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 | [Appointment booking](https://github.com/may786/appointment-booking-system) | Scheduling, overlap detection, cancellation |
 | [Real-time chat](https://github.com/may786/realtime-chat-application) | Socket.IO, rooms and member presence |
 | [Authentication API](https://github.com/may786/nodejs-authentication-api) | Hashing, expiration, token revocation and rate limiting |
+| [Django commerce suite](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) | Django catalog, session cart, atomic checkout, staff fulfillment, support tickets and read-only inventory reporting |
 | [Laravel REST API](https://github.com/may786/laravel-rest-api) | Resource endpoints, pagination and validation |
 | [Market data comparison lab](https://github.com/may786/crypto-arbitrage-scanner) | Synthetic quote comparison and fee-aware calculations |
 | [Spring Boot Microservices](https://github.com/may786/spring-boot-microservices) | Two REST services, downstream HTTP calls and failure handling |
 | [React Admin Dashboard](https://github.com/may786/react-admin-dashboard) | Responsive work queue, TypeScript, filtering and browser persistence |
 | [Installment Management](https://github.com/may786/installment-management-system) | Java schedule allocation, MySQL JDBC and transactional records |
 | [Inventory Management](https://github.com/may786/inventory-management-system) | Laravel API, Vue interface and atomic stock movement ledger |
+
+## Python / Django e-commerce projects
+
+[Northline Commerce Django lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) includes four connected demonstrations: storefront and checkout, inventory and fulfillment, customer support, and reporting. It uses real Django models, migrations, forms, authentication, templates, a paginated product JSON API and 20 regression tests. The lab includes six extension exercises and uses synthetic data only.
 
 ## Technical practice
 
