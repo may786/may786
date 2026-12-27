@@ -34,7 +34,7 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 
 ## Python / Django e-commerce projects
 
-[Northline Commerce Django lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) includes four connected demonstrations: storefront and checkout, inventory and fulfillment, customer support, and reporting. It uses real Django models, migrations, forms, authentication, templates, a paginated product JSON API and 28 regression tests. The lab includes six extension exercises and uses synthetic data only.
+[Northline Commerce Django lab](https://github.com/may786/python-coding-challenges/tree/main/django-commerce-lab) includes four connected demonstrations: storefront and checkout, inventory and fulfillment, customer support, and reporting. It uses real Django models, migrations, forms, authentication, templates, a paginated product JSON API and 37 regression tests. The lab includes six extension exercises and uses synthetic data only.
 
 ## Technical practice
 
