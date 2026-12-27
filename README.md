@@ -56,6 +56,19 @@ Four additional runnable mini-apps in the [Next.js portfolio](https://github.com
 
 [Business logic source](https://github.com/may786/fullstack-developer-portfolio/tree/main/lib/labs) · [Automated tests](https://github.com/may786/fullstack-developer-portfolio/tree/main/tests)
 
+## Bagisto / Laravel e-commerce maintenance
+
+[Four maintenance projects with Artisan commands, sample CSV exports and a troubleshooting runbook](https://github.com/may786/laravel-rest-api/tree/main/maintenance/bagisto):
+
+| Project | What it demonstrates |
+| --- | --- |
+| Catalog integrity auditor | Duplicate SKU, category hierarchy, orphan links, stock and image checks |
+| Migration rehearsal | Dry-run catalog differences, safe target-only retention, blocking invalid data |
+| Media integrity audit | Missing and empty image files, safe relative paths and symlink containment |
+| Backup verification | Checksum and file freshness validation for local backups |
+
+These are original Bagisto-oriented Laravel demonstrations tested on normalized synthetic data, not a claim of production deployments or direct integration with a specific Bagisto release.
+
 ## Engineering walkthroughs
 
 - [RetailDesk returns workflow](https://github.com/may786/pos-accounting-system#receipt-based-returns) — models partial returns, idempotent requests, stock restoration and net-sales reporting in SQLite transactions.
