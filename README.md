@@ -43,6 +43,19 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 - [React practical exercises](https://github.com/may786/react-practical-exercises): 5 applied practice modules and tested logic.
 - [System design patterns](https://github.com/may786/system-design-patterns): 6 executable architecture and resilience examples.
 
+## Interactive full-stack business labs
+
+Four additional runnable mini-apps in the [Next.js portfolio](https://github.com/may786/fullstack-developer-portfolio#interactive-business-labs), with React interfaces, JSON API endpoints and automated tests:
+
+| App | Practical skill demonstrated |
+| --- | --- |
+| Invoice Studio | Integer-cent billing calculations and tax input validation |
+| Expense Lens | Budget tracking and expense aggregation |
+| Import Inspector | CSV parsing, duplicate detection and data validation |
+| Capacity Planner | Team availability and workload analysis |
+
+[Business logic source](https://github.com/may786/fullstack-developer-portfolio/tree/main/lib/labs) · [Automated tests](https://github.com/may786/fullstack-developer-portfolio/tree/main/tests)
+
 ## Engineering quality
 
 - Review the six pinned repositories first for a cross-section of frontend, backend and database work.
