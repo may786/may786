@@ -6,9 +6,9 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 
 ## Technologies represented
 
-- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue
 - **Backend:** PHP, Laravel, Node.js, Express, Java, Spring Boot, Python, FastAPI
-- **Data:** SQLite, MongoDB, H2, SQL, transactional data modelling
+- **Data:** SQLite, MySQL, MongoDB, H2, SQL, transactional data modelling
 - **Engineering:** Git, validation, API design, automated testing, documentation
 
 ## Selected projects
@@ -26,12 +26,28 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 | [Authentication API](https://github.com/may786/nodejs-authentication-api) | Hashing, expiration, token revocation and rate limiting |
 | [Laravel REST API](https://github.com/may786/laravel-rest-api) | Resource endpoints, pagination and validation |
 | [Market data comparison lab](https://github.com/may786/crypto-arbitrage-scanner) | Synthetic quote comparison and fee-aware calculations |
+| [Spring Boot Microservices](https://github.com/may786/spring-boot-microservices) | Two REST services, downstream HTTP calls and failure handling |
+| [React Admin Dashboard](https://github.com/may786/react-admin-dashboard) | Responsive work queue, TypeScript, filtering and browser persistence |
+| [Installment Management](https://github.com/may786/installment-management-system) | Java schedule allocation, MySQL JDBC and transactional records |
+| [Inventory Management](https://github.com/may786/inventory-management-system) | Laravel API, Vue interface and atomic stock movement ledger |
 
 ## Technical practice
 
 - [JavaScript coding challenges](https://github.com/may786/javascript-coding-challenges): 25 exercises with automated tests.
 - [SQL interview lab](https://github.com/may786/sql-interview-questions): 20 queries, relational fixture database and expected-result tests.
 - [Full-stack developer portfolio](https://github.com/may786/fullstack-developer-portfolio): Next.js website source with project directory.
+- [TypeScript coding challenges](https://github.com/may786/typescript-coding-challenges): 8 typed exercises with tests.
+- [PHP programming exercises](https://github.com/may786/php-programming-exercises): 8 PHP utilities with checks.
+- [Python coding challenges](https://github.com/may786/python-coding-challenges): 8 data processing problems with tests.
+- [Java programming exercises](https://github.com/may786/java-programming-exercises): 8 Java exercises with executable checks.
+- [React practical exercises](https://github.com/may786/react-practical-exercises): 5 applied practice modules and tested logic.
+- [System design patterns](https://github.com/may786/system-design-patterns): 6 executable architecture and resilience examples.
+
+## Engineering quality
+
+- Review the six pinned repositories first for a cross-section of frontend, backend and database work.
+- The project repositories include source code, reproducible setup instructions and automated CI configuration. See each repository's Actions tab for actual build/test status.
+- Demo projects use synthetic data; limitations are documented in each repository.
 
 Each repository includes a README explaining its scope, design and local setup. The demonstrations are AI-assisted original portfolio starters, not claims of commercial deployment or independently authored client work. Review individual repository limitations and tests.
 
