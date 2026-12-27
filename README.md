@@ -89,3 +89,12 @@ These are original Bagisto-oriented Laravel demonstrations tested on normalized 
 Each repository includes a README explaining its scope, design and local setup. The demonstrations are AI-assisted original portfolio starters, not claims of commercial deployment or independently authored client work. Review individual repository limitations and tests.
 
 [Browse all repositories](https://github.com/may786?tab=repositories)
+
+## REST API engineering projects
+
+| API project | Demonstrated skills |
+| --- | --- |
+| [Django Commerce API v1](https://github.com/may786/python-coding-challenges/blob/main/django-commerce-lab/docs/commerce-api.md) | 10 operations for CSRF-protected sessions, authenticated orders, paginated catalog, idempotent checkout and staff fulfillment; [OpenAPI](https://github.com/may786/python-coding-challenges/blob/main/django-commerce-lab/docs/commerce-openapi.json) |
+| [Laravel Inventory API v1](https://github.com/may786/laravel-rest-api/blob/main/docs/inventory-api.md) | 7 operations for product CRUD, soft archive, optimistic concurrency and transactional stock ledger; [OpenAPI](https://github.com/may786/laravel-rest-api/blob/main/docs/inventory-openapi.json) |
+
+Both projects include original implementation code, integration tests, example API workflows and CI. They are educational local services using synthetic data, not production deployments.
