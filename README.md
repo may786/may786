@@ -16,7 +16,7 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 | Project | What it demonstrates |
 | --- | --- |
 | [Enterprise ERP](https://github.com/may786/enterprise-erp-system) | Inventory control, movement ledger, transactions |
-| [Retail POS](https://github.com/may786/pos-accounting-system) | Register dashboard, reliable checkout, reports |
+| [Retail POS](https://github.com/may786/pos-accounting-system) | Register dashboard, atomic checkout and receipt-based returns, net-sales reporting |
 | [Multi-vendor E-commerce](https://github.com/may786/multivendor-ecommerce) | Catalog, vendor filtering, cart and ordering |
 | [SaaS CRM](https://github.com/may786/saas-crm-platform) | Sales pipeline, tenant-scoped deals, React/TypeScript |
 | [HR & payroll](https://github.com/may786/hr-payroll-management) | Java/Spring Boot, employee directory and simplified payroll |
@@ -35,10 +35,10 @@ I focus on practical business applications, responsive web interfaces, REST APIs
 
 - [JavaScript coding challenges](https://github.com/may786/javascript-coding-challenges): 25 exercises with automated tests.
 - [SQL interview lab](https://github.com/may786/sql-interview-questions): 20 queries, relational fixture database and expected-result tests.
-- [Full-stack developer portfolio](https://github.com/may786/fullstack-developer-portfolio): Next.js website source with project directory.
+- [Full-stack developer portfolio](https://github.com/may786/fullstack-developer-portfolio): Next.js project directory with keyword search, technology filters and four interactive labs.
 - [TypeScript coding challenges](https://github.com/may786/typescript-coding-challenges): 8 typed exercises with tests.
-- [PHP programming exercises](https://github.com/may786/php-programming-exercises): 8 PHP utilities with checks.
-- [Python coding challenges](https://github.com/may786/python-coding-challenges): 8 data processing problems with tests.
+- [PHP programming exercises](https://github.com/may786/php-programming-exercises): 8 PHP utilities plus [8 Laravel component exercises](https://github.com/may786/php-programming-exercises/tree/main/laravel-lab) with tests.
+- [Python coding challenges](https://github.com/may786/python-coding-challenges): 8 data processing problems plus [9 advanced algorithms](https://github.com/may786/python-coding-challenges/tree/main/algorithms) with tests.
 - [Java programming exercises](https://github.com/may786/java-programming-exercises): 8 Java exercises with executable checks.
 - [React practical exercises](https://github.com/may786/react-practical-exercises): 5 applied practice modules and tested logic.
 - [System design patterns](https://github.com/may786/system-design-patterns): 6 executable architecture and resilience examples.
@@ -55,6 +55,12 @@ Four additional runnable mini-apps in the [Next.js portfolio](https://github.com
 | Capacity Planner | Team availability and workload analysis |
 
 [Business logic source](https://github.com/may786/fullstack-developer-portfolio/tree/main/lib/labs) · [Automated tests](https://github.com/may786/fullstack-developer-portfolio/tree/main/tests)
+
+## Engineering walkthroughs
+
+- [RetailDesk returns workflow](https://github.com/may786/pos-accounting-system#receipt-based-returns) — models partial returns, idempotent requests, stock restoration and net-sales reporting in SQLite transactions.
+- [Data structures and algorithms lab](https://github.com/may786/python-coding-challenges/tree/main/algorithms) — graph traversal, shortest paths, sorting, union-find, topological ordering and LRU caching with complexity notes.
+- [Laravel component exercises](https://github.com/may786/php-programming-exercises/tree/main/laravel-lab) — actual Illuminate validation and collection pipelines, checked by Composer and GitHub Actions.
 
 ## Engineering quality
 
